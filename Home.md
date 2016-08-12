@@ -55,7 +55,8 @@
 
 ## Download
 
-- Nothing
+- [Google Drive - release](https://drive.google.com/drive/folders/0ByoQOmqDxjD7N3Rocm9DeGRkTkU)
+    - **DO NOT MIRROR ANYTHING**
 
 ## Thanks
 
