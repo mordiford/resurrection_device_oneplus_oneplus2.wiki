@@ -13,12 +13,7 @@
 
 ## Changelog
 
-- ResurrectionRemix
-    - [https://github.com/ResurrectionRemix/android_vendor_resurrection/blob/marshmallow/CHANGELOG.mkdn](https://github.com/ResurrectionRemix/android_vendor_resurrection/blob/marshmallow/CHANGELOG.mkdn)
-- Device configurations
-    - [https://github.com/mordiford/resurrection_device_oneplus_oneplus2/commits/saki](https://github.com/mordiford/resurrection_device_oneplus_oneplus2/commits/saki)
-- Kernel
-    - [https://github.com/mordiford/saki-op2-kernel/commits/saki-v3](https://github.com/mordiford/saki-op2-kernel/commits/saki-v3)
+- [https://github.com/ResurrectionRemix/android_vendor_resurrection/blob/marshmallow/CHANGELOG.mkdn](https://github.com/ResurrectionRemix/android_vendor_resurrection/blob/marshmallow/CHANGELOG.mkdn)
 
 ## Installation
 
