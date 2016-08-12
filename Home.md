@@ -53,3 +53,20 @@
 ## Download
 
 - Nothing
+
+## Thanks
+
+- https://github.com/Grarak (CM maintainer)
+- https://github.com/Shreeesha (previous RR maintainer)
+- https://github.com/CyanogenMod
+- https://github.com/Altaf-Mahdi
+- and all contributers
+
+## Author
+
+### lindwurm
+
+- https://maud.io
+- https://twitter.com/lindwurm
+- https://github.com/lindwurm
+- http://forum.xda-developers.com/member.php?u=6024671
