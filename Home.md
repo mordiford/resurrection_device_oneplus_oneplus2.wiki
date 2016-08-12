@@ -7,6 +7,7 @@
 - UBERTC Optimized
     - `gcc version 4.9.4 20160726 (UBERTC-4.9.4)`
 - Include **[saki-op2-kernel](https://github.com/mordiford/saki-op2-kernel)**
+    - Features: [https://github.com/mordiford/saki-op2-kernel/blob/saki-v3/README.md](https://github.com/mordiford/saki-op2-kernel/blob/saki-v3/README.md)
 - Use **[KernelAdiutor-Mod](https://github.com/yoinx/kernel_adiutor)** instead of [KernelAdiutor](https://github.com/Grarak/KernelAdiutor).
 - No OTA
 - No SUPPORT
