@@ -1,7 +1,7 @@
-# UNOFFICIAL Resurrection Remix v5.7.3 for OnePlus 2
+# Resurrection Remix v5.7.3 for OnePlus 2
 ![](https://avatars1.githubusercontent.com/u/4931972?v=3&s=200)
 
-- UNOFFICIAL
+- **UNOFFICIAL**
 - `android-6.0.1_r61`
     - Security Patch Level: `2016-08-05` (latest)
 - UBERTC Optimized
