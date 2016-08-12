@@ -42,8 +42,8 @@
 
 ### Doesn't work
 
-- ~~Notification Slider~~ fixed
-- ~~Guesture (without D2TW)~~ fixed
+- ~~Notification Slider~~ ...**Fixed**
+- ~~Guesture (without D2TW)~~ ...**Fixed**
 - please tell me
 
 ### Etc
