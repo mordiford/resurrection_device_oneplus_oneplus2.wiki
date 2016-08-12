@@ -57,6 +57,7 @@
 
 - [Google Drive - release](https://drive.google.com/drive/folders/0ByoQOmqDxjD7N3Rocm9DeGRkTkU)
     - **DO NOT MIRROR ANYTHING**
+- All releases are tested by me before publish
 
 ## Thanks
 
