@@ -11,8 +11,9 @@
 - Include **[saki-op2-kernel](https://github.com/mordiford/saki-op2-kernel)**
     - Features: [https://github.com/mordiford/saki-op2-kernel/blob/saki-v3/README.md](https://github.com/mordiford/saki-op2-kernel/blob/saki-v3/README.md)
 - Use **[KernelAdiutor-Mod](https://github.com/yoinx/kernel_adiutor)** instead of [KernelAdiutor](https://github.com/Grarak/KernelAdiutor).
-- No OTA
+- **OTA TESTING**
 - No SUPPORT
+    - but tested before publish
 
 ## Changelog
 
@@ -57,7 +58,7 @@
 
 - [Google Drive - release](https://drive.google.com/drive/folders/0ByoQOmqDxjD7N3Rocm9DeGRkTkU)
     - **DO NOT MIRROR ANYTHING**
-- All releases are tested by me before publish
+- All releases have been tested before publish
 
 ## Thanks
 
